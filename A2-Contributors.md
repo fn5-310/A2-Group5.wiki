@@ -16,7 +16,7 @@ Contributions are listed below, categorised as necessary:
 - *Frontend*: Added a recipe generation button and section that allows users to generate recipes using ingredients in their shopping basket.
 - *Testing*: Added test cases for LLM integration and recipe generation functionality.
 - *Documentation*: Updated the README with instructions for configuring the .env file and running the Woolsworth database.
-- *Other*: Worked on improving SonarQube coverage reporting and incorporating frontend test coverage into the analysis.
+- *Other*: Worked on improving SonarQube coverage reporting and incorporating frontend test coverage into the analysis. + Fixed the sonar actions issues between group4 and fn5 organisations.
 
 ## George Talukder (`MonkePeek`)
 - *Backend*: Implemented backend webscraper to extract data from Woolworths.
