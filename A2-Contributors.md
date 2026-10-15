@@ -15,7 +15,7 @@ Contributions are listed below, categorised as necessary:
 - *Backend*: Implemented OpenAI LLM integration for recipe generation.
 - *Frontend*: Added a recipe generation button and section that allows users to generate recipes using ingredients in their shopping basket.
 - *Testing*: Added test cases for LLM integration and recipe generation functionality.
-- *Documentation*: Updated the README with instructions for configuring the .env file and running the Woolsworth database, helped with refining the A2 mistakes during development page.
+- *Documentation*: Updated the README with instructions for configuring the .env file and running the Woolsworth database, helped with refining the A2 mistakes during development page, filled out the meeting minutes page.
 - *Other*: Worked on improving SonarQube coverage reporting and incorporating frontend test coverage into the analysis. + Fixed the sonar actions issues between group4 and fn5 organisations.
 
 ## George Talukder (`MonkePeek`)
