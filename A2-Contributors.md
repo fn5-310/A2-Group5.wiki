@@ -14,5 +14,8 @@ Contributions are listed below, categorised as necessary:
 ## Vincent Ung (`Comrademonke`)
 
 ## George Talukder (`MonkePeek`)
-
+- *Backend*: Implemented backend webscraper to extract data from Woolworths.
+- *Frontend*: Implemented the everyday rewards toggle button for Woolworths items with member prices
+- *Testing*: Added test cases for the Woolworths webscraper and the Loyalty card feature.
+- *Other*: Helped fix the sonar actions issue and other sonar reliability problems.
 ## Ivan Yu (`ivanyuch`)
