@@ -15,13 +15,13 @@ Contributions are listed below, categorised as necessary:
 - *Backend*: Implemented OpenAI LLM integration for recipe generation.
 - *Frontend*: Added a recipe generation button and section that allows users to generate recipes using ingredients in their shopping basket.
 - *Testing*: Added test cases for LLM integration and recipe generation functionality.
-- *Documentation*: Updated the README with instructions for configuring the .env file and running the Woolsworth database.
+- *Documentation*: Updated the README with instructions for configuring the .env file and running the Woolsworth database, helped with refining the A2 mistakes during development page.
 - *Other*: Worked on improving SonarQube coverage reporting and incorporating frontend test coverage into the analysis. + Fixed the sonar actions issues between group4 and fn5 organisations.
 
 ## George Talukder (`MonkePeek`)
 - *Backend*: Implemented backend webscraper to extract data from Woolworths.
 - *Frontend*: Implemented the everyday rewards toggle button for Woolworths items with member prices
 - *Testing*: Added test cases for the Woolworths webscraper and the Loyalty card feature.
-- *Documentation*: Made the refactoring wiki page covering details on the refortoring of the woolworths scraper class.
+- *Documentation*: Made the refactoring wiki page covering details on the refortoring of the woolworths scraper class, made the A2 mistakes during development page.
 - *Other*: Helped fix the sonar actions issue and other sonar reliability problems, refactored the woolworths scraper class.
 ## Ivan Yu (`ivanyuch`)
