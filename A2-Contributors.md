@@ -22,5 +22,6 @@ Contributions are listed below, categorised as necessary:
 - *Backend*: Implemented backend webscraper to extract data from Woolworths.
 - *Frontend*: Implemented the everyday rewards toggle button for Woolworths items with member prices
 - *Testing*: Added test cases for the Woolworths webscraper and the Loyalty card feature.
-- *Other*: Helped fix the sonar actions issue and other sonar reliability problems.
+- *Documentation*: Made the refactoring wiki page covering details on the refortoring of the woolworths scraper class.
+- *Other*: Helped fix the sonar actions issue and other sonar reliability problems, refactored the woolworths scraper class.
 ## Ivan Yu (`ivanyuch`)
