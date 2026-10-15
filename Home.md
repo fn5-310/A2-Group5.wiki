@@ -111,6 +111,15 @@ Mistakes and Lessons Learned
 </tr>
 
 <tr>
+<td>Read about our maintainability refactor</td>
+<td>
+<a href="https://github.com/fn5-310/A2-Group5/wiki/Refactor:-Woolworths-Scraper">
+Refactor: Woolworths Scraper
+</a>
+</td>
+</tr>
+
+<tr>
 <td>See the Snyk wiki</td>
 <td>
 <a href="https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/_Snyk">
