@@ -8,9 +8,9 @@ Contributions are listed below, categorised as necessary:
 - *Other*: Implemented SonarCloud fix for code coverage, implementing JaCoCo.
 
 ## Harry Wu (`harrywu23`)
-- *Backend*: Implemented item stock status for individual store locations. Added per-store stock quantities and a stock status (in stock / low stock / out of stock), and updated the basket comparison so a store without enough stock of an item no longer counts as able to fill the basket. Each missing item now reports why it's missing (not sold here, out of stock, or not enough stock).
-- *Frontend*: Added stock status labels to the store comparison cards: a reason next to each missing item ("Not sold here", "Out of stock", "Only N in stock") and a "Low stock" label on items that are running low.
-- *Testing*: Added backend tests for the out-of-stock, insufficient-stock and low-but-sufficient-stock cases, plus frontend tests for the new labels, and updated existing tests for the model changes.
+- *Backend*: Implemented item stock status for individual store locations. Added an optional per-store stock quantity and a stock status (in stock / low stock / out of stock), and updated the basket comparison so a store without enough stock of an item no longer counts as able to fill the basket. Each missing item now reports why it's missing (not sold here, out of stock, or not enough stock). Stock is treated as unknown (and available) when it isn't recorded, so the feature works alongside the webscraped data and member prices, and is ready for the scrapers to supply stock levels later.
+- *Frontend*: Added stock status labels to the store comparison cards: a reason next to each missing item ("Not sold here", "Out of stock", "Only N in stock") and a "Low stock" label on items that are running low, shown alongside the existing member price labels.
+- *Testing*: Added backend tests for the out-of-stock, insufficient-stock, low-but-sufficient-stock and unknown-stock cases, plus tests for the stock status rules and frontend tests for the new labels.
 - *Documentation*: 
 - *Other*: 
 ## Will Jin (`willjinjin`)
