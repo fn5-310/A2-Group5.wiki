@@ -113,7 +113,7 @@ Mistakes and Lessons Learned
 <tr>
 <td>Read about our maintainability refactor</td>
 <td>
-<a href="https://github.com/fn5-310/A2-Group5/wiki/Refactor:-Woolworths-Scraper">
+<a href="https://github.com/fn5-310/A2-Group5/wiki/Refactoring:-Woolworths-Scraper">
 Refactor: Woolworths Scraper
 </a>
 </td>
