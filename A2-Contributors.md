@@ -8,7 +8,11 @@ Contributions are listed below, categorised as necessary:
 - *Other*: Implemented SonarCloud fix for code coverage, implementing JaCoCo.
 
 ## Harry Wu (`harrywu23`)
-
+- *Backend*: Implemented item stock status for individual store locations. Added per-store stock quantities and a stock status (in stock / low stock / out of stock), and updated the basket comparison so a store without enough stock of an item no longer counts as able to fill the basket. Each missing item now reports why it's missing (not sold here, out of stock, or not enough stock).
+- *Frontend*: Added stock status labels to the store comparison cards: a reason next to each missing item ("Not sold here", "Out of stock", "Only N in stock") and a "Low stock" label on items that are running low.
+- *Testing*: Added backend tests for the out-of-stock, insufficient-stock and low-but-sufficient-stock cases, plus frontend tests for the new labels, and updated existing tests for the model changes.
+- *Documentation*: 
+- *Other*: 
 ## Will Jin (`willjinjin`)
 
 ## Vincent Ung (`Comrademonke`)
