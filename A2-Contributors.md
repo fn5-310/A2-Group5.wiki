@@ -13,6 +13,7 @@ Contributions are listed below, categorised as necessary:
 - *Testing*: Added backend tests for the out-of-stock, insufficient-stock, low-but-sufficient-stock and unknown-stock cases, plus tests for the stock status rules and frontend tests for the new labels.
 - *Documentation*: 
 - *Other*: 
+- *Use of Generative AI*: Used Claude Code (Anthropic) to help implement and test the item stock status feature when I didn't know what to do. All changes were reviewed, tested and committed by me.
 ## Will Jin (`willjinjin`)
 
 ## Vincent Ung (`Comrademonke`)
