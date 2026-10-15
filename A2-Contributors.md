@@ -12,6 +12,11 @@ Contributions are listed below, categorised as necessary:
 ## Will Jin (`willjinjin`)
 
 ## Vincent Ung (`Comrademonke`)
+- *Backend*: Implemented OpenAI LLM integration for recipe generation.
+- *Frontend*: Added a recipe generation button and section that allows users to generate recipes using ingredients in their shopping basket.
+- *Testing*: Added test cases for LLM integration and recipe generation functionality.
+- *Documentation*: Updated the README with instructions for configuring the .env file and running the Woolsworth database.
+- *Other*: Worked on improving SonarQube coverage reporting and incorporating frontend test coverage into the analysis.
 
 ## George Talukder (`MonkePeek`)
 - *Backend*: Implemented backend webscraper to extract data from Woolworths.
