@@ -30,3 +30,8 @@ Contributions are listed below, categorised as necessary:
 - *Documentation*: Made the refactoring wiki page covering details on the refactoring of the Woolworths scraper class, made the A2 mistakes during development page.
 - *Other*: Helped fix the sonar actions issue and other sonar reliability problems, refactored the woolworths scraper class.
 ## Ivan Yu (`ivanyuch`)
+- - *Backend*: Implemented coordinates system linked to each store we are scraping.
+- *Frontend*: Implemented showing user distance to stores through calculating distance by looking at user coordinates and store coordinates. Updated CSS to fit newly added sections.
+- *Testing*: Added test cases for coordinates systems, calculations, and all files impacted from changes above
+- *Documentation*:
+- *Other*:
