@@ -2,7 +2,7 @@ Contributions are listed below, categorised as necessary:
 
 ## Calvin Shih (`Crynner`)
 - *Backend*: Implemented backend webscraper to extract data from Pak'nSave and New World.
-- *Frontend*: 
+- *Frontend*: Implemented extra toggle chips for Allergens, distinct from dietary, based on scraped data. Added support for 6 stores (Paknsave Manukau, Albany, Royal Oak, and New World Browns Bay, Albany, Queen St Metro)
 - *Testing*: Added test cases for webscraper, reworked existing backend test cases
 - *Documentation*: Worked on new wiki, Contributors, Adding New Stores section, Meeting Minutes, etc.
 - *Other*: Implemented SonarCloud fix for code coverage, implementing JaCoCo.
