@@ -15,7 +15,11 @@ Contributions are listed below, categorised as necessary:
 - *Other*: Fixed the Snyk vulnerabilities by upgrading Spring Boot to 4.1.1 and jackson-databind to 2.21.7, as separate PRs. Reviewed teammates' PRs (#109 store distance, #110 distance filter), pulling them locally to run the tests, and found a missing CSS brace in #109 that broke styling across the page.
 - *Use of Generative AI*: Used Claude Code (Anthropic) to help implement and test the item stock status feature, fix the SonarCloud and Snyk issues. All changes were reviewed, tested and committed by me.
 ## Will Jin (`willjinjin`)
-
+- *Backend*: Implemented logic to calculate each store’s distance from the user and exclude stores outside the range set by a slider.
+- *Frontend*: Implemented the user geolocation grabber method using the browser’s location API, and the distance slider for filtering stores by distance.
+- *Testing*: Added test cases for the geolocation grabber and the distance filtering feature.
+- *Documentation*:
+- *Other*: Reviewed and merged pull requests, created issues to clear.
 ## Vincent Ung (`Comrademonke`)
 - *Backend*: Implemented OpenAI LLM integration for recipe generation.
 - *Frontend*: Added a recipe generation button and section that allows users to generate recipes using ingredients in their shopping basket.
