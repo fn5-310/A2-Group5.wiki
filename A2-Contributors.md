@@ -12,7 +12,7 @@ Contributions are listed below, categorised as necessary:
 - *Frontend*: Added stock status labels to the store comparison cards: a reason next to each missing item ("Not sold here", "Out of stock", "Only N in stock") and a "Low stock" label on items that are running low, shown alongside the existing member price labels. Fixed the frontend SonarCloud issues (nested ternaries, a redundant fragment, and badge colour contrast to meet WCAG AA).
 - *Testing*: Added backend tests for the out-of-stock, insufficient-stock, low-but-sufficient-stock and unknown-stock cases, plus tests for the stock status rules and frontend tests for the new labels. Replaced a placeholder controller test and a fully commented-out test class with real tests for the product search endpoint and the model classes.
 - *Documentation*: Wrote issues for the SonarCloud and Snyk fixes, and updated the Spring Boot version in the README tech stack.
-- *Other*: Fixed the Snyk vulnerabilities by upgrading Spring Boot to 4.1.1 and jackson-databind to 2.21.7, as separate PRs. Reviewed teammates' PRs (#109 store distance, #110 distance filter), pulling them locally to run the tests, and found a missing CSS brace in #109 that broke styling across the page.
+- *Other*: Fixed the Snyk vulnerabilities by upgrading Spring Boot to 4.1.1 and jackson-databind to 2.21.7, as separate PRs. 
 - *Use of Generative AI*: Used Claude Code (Anthropic) to help implement and test the item stock status feature, fix the SonarCloud and Snyk issues. All changes were reviewed, tested and committed by me.
 ## Will Jin (`willjinjin`)
 - *Backend*: Implemented logic to calculate each store’s distance from the user and exclude stores outside the range set by a slider.
