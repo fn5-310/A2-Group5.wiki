@@ -18,5 +18,20 @@ After all the fixes, there is only 1 notable vulnerability (with 3 transitive is
 ---
 ## SonarCloud
 
+After the issues with SonarCloud (see A2 Mistakes during Development), there were refactors that were required, as code coverage was only around 65% and with 53 issues, as shown from the images below:
+
+<img width="663" height="320" alt="image" src="https://github.com/user-attachments/assets/51f03375-5eec-4b21-ac99-5c5c298a2089" />
+<img width="660" height="343" alt="image" src="https://github.com/user-attachments/assets/4b5f57e0-9afe-4bf7-a18f-f582b6616cf9" />
+
+There were many cases for which the cause was repeated, e.g. cookie header names being repeated, or `System.err.println` utilisation instead of using a logger. Once the majority of the features have been added, we made a major refactoring PR to address most of the issues ([#111](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/pull/111)). After this, the total number of issues went down to 4, and the code coverage went up to 91%, above the 80% cutoff. The SonarCloud statistics and figure are shown from the images below.
+
+<img width="780" height="441" alt="image" src="https://github.com/user-attachments/assets/11d19cbe-307d-4b85-adf3-9d628100e11e" />
+<img width="1123" height="422" alt="image" src="https://github.com/user-attachments/assets/47859359-1f20-41f3-b9e6-88202b1e455a" />
+<img width="1137" height="423" alt="image" src="https://github.com/user-attachments/assets/504dc6d8-2009-4169-867f-7d2fca25213e" />
+<img width="795" height="407" alt="image" src="https://github.com/user-attachments/assets/b7c8871c-30a1-4be1-bc6d-c686c16e7df1" />
+<img width="1160" height="559" alt="image" src="https://github.com/user-attachments/assets/144802ad-15ac-4b8d-bc11-bf87817338ea" />
+
+
+
 
 
